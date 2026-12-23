@@ -1,0 +1,134 @@
+[
+  {
+    "column": "description",
+    "name": "Plot",
+    "type": "Text",
+    "required": "Yes",
+    "mode": "All",
+    "processing": "Lowercase, clean punctuation, word TF–IDF. Improved runs add character TF–IDF, length and flags.",
+    "missing": "Reject blank",
+    "language": "English recommended",
+    "validation": "1–10,000 characters. Must survive cleaning."
+  },
+  {
+    "column": "title",
+    "name": "Movie title",
+    "type": "Text",
+    "required": "No",
+    "mode": "Main + Editorial",
+    "processing": "Title terms or improved character patterns",
+    "missing": "Empty string",
+    "language": "Unicode names",
+    "validation": "Up to 500 characters"
+  },
+  {
+    "column": "actors",
+    "name": "Cast",
+    "type": "Text",
+    "required": "No",
+    "mode": "Main + Editorial",
+    "processing": "Comma-separated people. Improved runs add cast count and missing/single flags.",
+    "missing": "Empty string",
+    "language": "Unicode names",
+    "validation": "Up to 4,000 characters"
+  },
+  {
+    "column": "directors",
+    "name": "Directors",
+    "type": "Text",
+    "required": "No",
+    "mode": "Main + Editorial",
+    "processing": "Comma-separated people. Preserves director roles.",
+    "missing": "Empty string",
+    "language": "Unicode names",
+    "validation": "Up to 2,000 characters"
+  },
+  {
+    "column": "country",
+    "name": "Production countries",
+    "type": "Text",
+    "required": "No",
+    "mode": "Main + Editorial",
+    "processing": "Comma-separated countries. Trained vocabulary.",
+    "missing": "Empty string",
+    "language": "English names",
+    "validation": "Up to 1,000 characters"
+  },
+  {
+    "column": "year",
+    "name": "Release year",
+    "type": "Integer",
+    "required": "No",
+    "mode": "Main + Editorial",
+    "processing": "Median, min–max, clip. Improved runs also use a decade.",
+    "missing": "Training median. Missing bands use training mode.",
+    "language": "Language independent",
+    "validation": "1880–2100"
+  },
+  {
+    "column": "duration",
+    "name": "Runtime (min)",
+    "type": "Integer",
+    "required": "No",
+    "mode": "Main + Editorial",
+    "processing": "Median, min–max, clip. Improved runs also use a 10-minute band capped at 180 min.",
+    "missing": "Training median. Missing bands use training mode.",
+    "language": "Language independent",
+    "validation": "1–3,000 minutes"
+  },
+  {
+    "column": "humor",
+    "name": "Humor",
+    "type": "Integer",
+    "required": "Yes",
+    "mode": "Editorial only",
+    "processing": "Baseline uses fitted scale. Improved uses level indicator and half-value, both weighted 0.15.",
+    "missing": "Reject incomplete scores",
+    "language": "Language independent",
+    "validation": "Recorded FilmTV value 0–5"
+  },
+  {
+    "column": "rhythm",
+    "name": "Rhythm",
+    "type": "Integer",
+    "required": "Yes",
+    "mode": "Editorial only",
+    "processing": "Baseline uses fitted scale. Improved uses level indicator and half-value, both weighted 0.15.",
+    "missing": "Reject incomplete scores",
+    "language": "Language independent",
+    "validation": "Recorded FilmTV value 0–5"
+  },
+  {
+    "column": "effort",
+    "name": "Effort",
+    "type": "Integer",
+    "required": "Yes",
+    "mode": "Editorial only",
+    "processing": "Baseline uses fitted scale. Improved uses level indicator and half-value, both weighted 0.15.",
+    "missing": "Reject incomplete scores",
+    "language": "Language independent",
+    "validation": "Recorded FilmTV value 0–5"
+  },
+  {
+    "column": "tension",
+    "name": "Tension",
+    "type": "Integer",
+    "required": "Yes",
+    "mode": "Editorial only",
+    "processing": "Baseline uses fitted scale. Improved uses level indicator and half-value, both weighted 0.15.",
+    "missing": "Reject incomplete scores",
+    "language": "Language independent",
+    "validation": "Recorded FilmTV value 0–5"
+  },
+  {
+    "column": "erotism",
+    "name": "Erotism",
+    "type": "Integer",
+    "required": "Yes",
+    "mode": "Editorial only",
+    "processing": "Baseline uses fitted scale. Improved uses level indicator and half-value, both weighted 0.15.",
+    "missing": "Reject incomplete scores",
+    "language": "Language independent",
+    "validation": "Recorded FilmTV value 0–5"
+  }
+]
